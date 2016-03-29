@@ -14,3 +14,7 @@
 
 * https://siguniang.wordpress.com/2016/01/10/notes-on-information-retrieval-precision-recall-f1-score/
 * http://nlp.dse.ibaraki.ac.jp/~shinnou/zemi2011/ml4nlp/ml4nlp-rinka-0701.pdf
+
+HTML5を使って音声認識するアプリ
+
+* https://github.com/icoxfog417/PresentationConsultantSayuri
