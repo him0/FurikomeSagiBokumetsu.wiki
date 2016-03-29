@@ -9,3 +9,8 @@
 * https://github.com/tornadoweb/tornado/tree/master/demos/chat
 * http://qiita.com/Hironsan/items/b9375e110dbb9bde7650
 * https://github.com/Hironsan/TornadoChatExample
+
+評価
+
+* https://siguniang.wordpress.com/2016/01/10/notes-on-information-retrieval-precision-recall-f1-score/
+* http://nlp.dse.ibaraki.ac.jp/~shinnou/zemi2011/ml4nlp/ml4nlp-rinka-0701.pdf
